@@ -49,7 +49,36 @@ The frontend is deployed on Vercel. The Express backend is currently run locally
 
 ## 📸 Screenshots
 
-Screenshots of the application will be added here.
+### Dashboard
+![CareerLens Dashboard](Screenshots/dashboard.png)
+
+### Resume Analysis
+![Resume Analysis](Screenshots/resume-analysis.png)
+![Resume Analysis](Screenshots/resume-analysis-2.png)
+![Resume Analysis Results](Screenshots/resume-analysis-result-01.png)
+![Resume Analysis Results](Screenshots/resume-analysis-result-02.png)
+
+### AI Career Roadmaps
+![Roadmap Generation](Screenshots/roadmap-generation.png)
+![Roadmap Overview](Screenshots/roadmap-overview.png)
+![Roadmap Learning Phases](Screenshots/roadmap-learning-phases.png)
+![Roadmap Projects and Milestones](Screenshots/roadmap-projects-milestones.png)
+
+### Skill Tracking
+![Skill Tracking](Screenshots/skills-tracking.png)
+
+### XP and Ranking System
+![XP and Rank](Screenshots/xp-rank.png)
+
+### Achievements
+![Achievements](Screenshots/achievements.png)
+
+### Analysis History
+![Analysis History](Screenshots/history.png)
+
+### Additional Features
+![More Options](Screenshots/more-options-01.png)
+![More Options](Screenshots/more-options-02.png)
 
 ## 👩‍💻 Developer
 
