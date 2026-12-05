@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Screenshots/careerlens-logo.png" width="100%" alt="CareerLens Logo">
+</p>
+
 # CareerLens – AI-Powered Career Guidance Platform
 
 CareerLens is an AI-powered career guidance platform designed to help users understand their skills, analyze their career readiness, and plan their learning journey.
